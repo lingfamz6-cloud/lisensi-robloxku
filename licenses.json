@@ -4,7 +4,7 @@
     {
       "buyer": "Pembeli A",
       "creatorId": 10825912135,
-      "creatorType": "Group",
+      "creatorType": "User",
       "placeIds": [71407572232861],
       "status": "ACTIVE"
     }
