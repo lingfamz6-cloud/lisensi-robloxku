@@ -1,19 +1,12 @@
 {
+  "asset": "TN DANCE ASSET",
   "licenses": [
     {
-      "placeId": 1234567890,
-      "creatorId": 9959256961,
-      "status": "active"
-    },
-    {
-      "placeId": 1234567890,
-      "creatorId": 222222222,
-      "status": "active"
-    },
-    {
-      "placeId": 1234567890,
-      "creatorId": 333333333,
-      "status": "active"
+      "buyer": "Pembeli A",
+      "creatorId": 123456789,
+      "creatorType": "Group",
+      "placeIds": [1111111111],
+      "status": "ACTIVE"
     }
   ]
 }
